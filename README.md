@@ -68,28 +68,34 @@ I focus on building responsive, user-friendly, maintainable, and performance-ori
 
 ---
 
-## Featured Projects
+## Featured Project
 
-### Glide Mortgage
+### Glide Mortgage — Modern Mortgage Web Application
 
-A modern mortgage web application currently in development, focused on responsive interfaces, reusable components, and modern frontend architecture.
+![Status](https://img.shields.io/badge/Status-In_Development-EAB308?style=flat-square)
+![Project](https://img.shields.io/badge/Project-Freelance-2563EB?style=flat-square)
 
-**Technologies:** React.js, Next.js, TypeScript, Tailwind CSS
+Glide Mortgage is an ongoing freelance web development project focused on building a modern mortgage website using React.js, Next.js, TypeScript, and Tailwind CSS.
 
-- [Live Preview](https://my-mortgage-two.vercel.app/)
-- [Source Code](https://github.com/iamarsalanarifkhan/My-Mortgage)
+The project demonstrates my hands-on experience with modern frontend technologies, responsive interfaces, reusable React components, and interactive user interfaces.
 
-### TaskFlow
+**Project Type:** Freelance Web Development
 
-A JavaScript project showcasing hands-on frontend development.
+**Project Status:** Currently in Development
 
-- [Source Code](https://github.com/iamarsalanarifkhan/taskflow)
+**Technologies:** Next.js, React.js, JavaScript, TypeScript, Tailwind CSS, Git, GitHub, Vercel
 
-### TV Show Finder
+**Development Focus:**
 
-A frontend project included in my web development portfolio.
+- Modern frontend development
+- Responsive web design
+- Reusable React components
+- Mortgage calculator interface
+- User interface development
+- Version control and application deployment
 
-- [Source Code](https://github.com/iamarsalanarifkhan/tv-show-finder)
+[![Live Preview](https://img.shields.io/badge/Live_Preview-Visit_Project-059669?style=for-the-badge&logo=vercel&logoColor=white)](https://my-mortgage-two.vercel.app/)
+[![Source Code](https://img.shields.io/badge/Source_Code-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/iamarsalanarifkhan/glide-mortgage)
 
 ---
 
@@ -145,7 +151,11 @@ I am currently open to professional roles and freelance opportunities in:
 - WooCommerce Development
 - Web Development
 
-**Work preferences:** On-site, Hybrid, and Remote
+**Work Preferences:** On-site, Hybrid, and Remote
+
+**Location:** Karachi, Pakistan
+
+---
 
 ## Connect With Me
 
